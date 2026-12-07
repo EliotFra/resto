@@ -1,0 +1,42 @@
+.card-info {
+  display: flex;
+  max-width: 25rem;
+  padding: 1.5rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.card-info-img {
+  display: flex;
+  max-height: 15rem;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+}
+.card-info-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.card-info-title {
+  font-size: 2rem;
+}
+
+.card-info-description-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 100%;
+}
+
+.card-info-description {
+  overflow-wrap: anywhere;
+  font-size: 1.125rem;
+  line-height: 150%;
+}
