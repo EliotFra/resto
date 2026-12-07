@@ -32,6 +32,8 @@
   align-items: center;
   border-radius: 0.5rem;
   border: 2px solid rgb(48, 23, 23);
+  width: 18rem;
+  box-sizing: border-box;
 }
 
 .form-reservation {
@@ -48,7 +50,6 @@
   align-items: center;
   border-radius: 0.5rem;
   background: #ec551e;
-  color: var(--background, hsl(41.1765deg 81% 91%));
+  color: #fbefd5;
   font-size: 1rem;
-  font-weight: 300;
 }
