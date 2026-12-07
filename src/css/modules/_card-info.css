@@ -12,7 +12,14 @@
   max-height: 15rem;
   flex-direction: column;
   align-items: flex-start;
-  align-self: stretch;
+}
+@media (min-width: 1024px) {
+  .card-info-img {
+    display: flex;
+    max-width: 27rem;
+    max-height: 25rem;
+    flex-shrink: 0;
+  }
 }
 .card-info-content {
   display: flex;
@@ -25,7 +32,11 @@
 .card-info-title {
   font-size: 2rem;
 }
-
+@media (min-width: 1024px) {
+  .card-info-title {
+    font-size: 3rem;
+  }
+}
 .card-info-description-container {
   display: flex;
   justify-content: center;
@@ -34,7 +45,11 @@
   width: 100%;
   max-width: 100%;
 }
-
+@media (min-width: 1024px) {
+  .card-info-description-container {
+    gap: 0.625rem;
+  }
+}
 .card-info-description {
   overflow-wrap: anywhere;
   font-size: 1.125rem;
