@@ -71,6 +71,13 @@
   background: #ec551e;
   color: #fbefd5;
   font-size: 1rem;
+  border: 1.5px solid #ec551e;
+  cursor: pointer;
+}
+.form-button:hover {
+  background: none;
+  color: #ec551e;
+  transition: all 0.3s ease-in-out;
 }
 
 @media (min-width: 1024px) {
