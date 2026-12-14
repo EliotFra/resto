@@ -6,7 +6,13 @@
   align-items: flex-start;
   gap: 1.25rem;
 }
-
+@media (min-width: 1024px) {
+  .card-info {
+    flex-direction: row;
+    max-width: 64rem;
+    padding: 4rem;
+  }
+}
 .card-info-img {
   display: flex;
   max-height: 15rem;
